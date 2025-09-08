@@ -1,0 +1,11 @@
+{
+  "data_path": "pid_map_content.json",
+  "output_dir": "experiment_results",
+  "metrics": [
+    "precision@1",
+    "precision@3", 
+    "mrr",
+    "ndcg@3"
+  ],
+  "sample_size": null
+}
